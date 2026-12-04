@@ -20,5 +20,5 @@ body {
 }
 
 /* Reserves space so the page doesn't jump while images load */
-.work   { aspect-ratio: 1920 / 1080; }   /* Portfolio-N.png */
+.work   { aspect-ratio: 8000 / 4500; }   /* Portfolio-N.png */
 .banner { aspect-ratio: 3840 / 200; }    /* all .gif files  */
